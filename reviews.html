@@ -55,6 +55,11 @@
       margin-bottom: 25px;
     }
 
+    .promo-section {
+      text-align: center;
+      margin-top: 50px;
+    }
+
     .title {
       font-size: 2.5rem;
       font-weight: bold;
@@ -72,7 +77,12 @@
       border-radius: 6px;
     }
 
-    .media-box iframe {
+    .promo-section .media-box {
+      margin-bottom: 0;
+    }
+
+    .media-box iframe,
+    .media-box video {
       width: 100%;
       aspect-ratio: 16 / 9;
       border: none;
@@ -190,6 +200,17 @@
       </div>
 
     </div>
+
+    <section class="promo-section">
+      <h2 class="title">PROMOTIONAL VIDEO</h2>
+
+      <div class="media-box">
+        <video controls>
+          <source src="Video 2.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </section>
 
   </main>
 
