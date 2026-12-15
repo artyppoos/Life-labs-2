@@ -27,7 +27,7 @@
       align-items: center;
       padding: 15px 5%;
       background: #ffffff;
-      border-bottom: 1px solid #e5e5e5;
+      border-bottom: 1px solid #dcd9ce;
     }
 
     .logo {
@@ -61,10 +61,10 @@
     }
 
     .title {
-      font-size: 2.5rem;
+      font-size: 2.2rem;
       font-weight: bold;
       letter-spacing: 2px;
-      margin-bottom: 30px;
+      margin-bottom: 25px;
     }
 
     .media-box {
@@ -90,25 +90,39 @@
       display: block;
     }
 
-    .viewer-count-bar {
+    .platform-note {
+      font-size: 0.85rem;
+      color: #555;
+      margin-top: 10px;
+      text-align: left;
+      line-height: 1.5;
+    }
+
+    .stats-bar {
       width: 100%;
       max-width: 700px;
       margin: 0 auto 25px auto;
       background: #ffffff;
       border: 1px solid #dcd9ce;
       border-radius: 6px;
-      padding: 14px 20px;
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 15px;
       text-align: center;
-      font-size: 1rem;
-      font-weight: bold;
-      color: #242424;
       box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
     }
 
-    .viewer-count-bar span {
+    .stat-item strong {
+      display: block;
+      font-size: 1.3rem;
+      color: #242424;
+    }
+
+    .stat-item span {
+      font-size: 0.85rem;
       color: #555;
-      font-weight: normal;
-      margin-right: 6px;
     }
 
     .content-wrapper {
@@ -141,6 +155,11 @@
       color: #444;
       font-size: 0.98rem;
       line-height: 1.65;
+      margin-bottom: 12px;
+    }
+
+    .info-block p:last-child {
+      margin-bottom: 0;
     }
 
     .analytics-grid {
@@ -148,6 +167,7 @@
       flex-direction: column;
       gap: 20px;
       margin-top: 15px;
+      margin-bottom: 18px;
     }
 
     .analytics-grid img {
@@ -156,6 +176,15 @@
       border-radius: 4px;
       border: 1px solid #e5e5e5;
       display: block;
+    }
+
+    @media (max-width: 600px) {
+      .title {
+        font-size: 1.6rem;
+      }
+      .info-block {
+        padding: 20px;
+      }
     }
   </style>
 </head>
@@ -175,16 +204,28 @@
 
       <div class="media-box">
         <iframe src="https://www.youtube.com/embed/OsZ5i1wMUB0" title="YouTube video player" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        <p class="platform-note"><strong>Platform Note:</strong> Our live stream took place on Facebook Live (where all analytics below were recorded). YouTube was part of our earlier plan and now serves as our archived recording embed.</p>
       </div>
 
-      <div class="viewer-count-bar">
-        <span>Peak Live Viewers:</span> 17 Viewers
+      <div class="stats-bar">
+        <div class="stat-item">
+          <strong>648 Views</strong>
+          <span>Total Facebook Plays</span>
+        </div>
+        <div class="stat-item">
+          <strong>181 Viewers</strong>
+          <span>Unique Individual Viewers</span>
+        </div>
+        <div class="stat-item">
+          <strong>17 Live Viewers</strong>
+          <span>Peak Concurrent Live Audience</span>
+        </div>
       </div>
 
       <div class="content-wrapper">
         <div class="info-block">
           <h2>Overview of the Livestream</h2>
-          <p>Our livestream focused on reviewing different foods and products that we purchased from Vermosa. Our hosts had the opportunity to present and try the products while sharing their thoughts and experiences with the audience. Through the livestream, we entertained our audience while giving them a better idea of the products, their features, and whether they were worth actually buying.</p>
+          <p>Our livestream focused on reviewing different foods and products that we purchased from Vermosa—including Korean Chicken BBQ (₱699), Dazzle Me Sunscreen (₱229), Donut (₱250), and Squishy (₱199). Starting at <strong>15:18</strong>, our hosts (Althea Francisco as main host, with Kirsteen Eugenio and Mikaela Legaspi as co-hosts and chat reader) presented and tried the items live while sharing honest "Buy or Bye" verdicts.</p>
         </div>
       </div>
     </section>
@@ -192,26 +233,30 @@
     <div class="content-wrapper">
 
       <div class="info-block">
-        <h2>Audience Analytics &amp; Engagement Data</h2>
+        <h2>Audience Analytics &amp; What the Numbers Mean</h2>
         <div class="analytics-grid">
-          <img src="Analytics1.jpg" alt="Views and Engagement Data">
-          <img src="Analytics2.jpg" alt="Audience Demographics and Traffic">
+          <img src="Analytics1.jpg" alt="Facebook Views and Engagement Data (12-day reporting period)">
+          <img src="Analytics2.jpg" alt="Facebook Audience Demographics and Traffic">
         </div>
+        <p><strong>648 Views vs. 181 Viewers (Same 12-Day Reporting Period):</strong> On Facebook Insights, <strong>648 Views</strong> counts total video plays (including replays and viewers scrolling past), whereas <strong>181 Viewers</strong> counts the unique individuals who watched the stream. These numbers show that our stream reached 181 distinct people and averaged roughly 3.5 plays per viewer, with 52.1% of reach coming from non-followers.</p>
+        <p><strong>What Views Alone Cannot Tell Us:</strong> While play counts measure overall reach, views alone cannot tell us how long each viewer stayed watching or which product review kept their attention the longest—only that the video started playing.</p>
       </div>
 
       <div class="info-block">
-        <h2>Viewer Feedback Summary</h2>
-        <p>Viewers enjoyed the stream because it was fun, engaging, and entertaining, especially watching the members try the products we bought from Vermosa. They also liked how we introduced and explained the different products, making the stream informative and enjoyable. Despite the technical difficulties, viewers appreciated the effort put into the stream and look forward to seeing more in the future.</p>
+        <h2>Connecting Viewer Feedback to a Real Review Moment</h2>
+        <p><strong>Real Moment from the Recording:</strong> At <strong>15:18</strong> in the recording when we began our product reviews—featuring the <strong>Korean Chicken BBQ (₱699)</strong>—viewers in the live chat reacted enthusiastically to the portion size and flavor, commenting that it looked worth buying. That live reaction shows that viewers were actively engaged during food taste-tests and wanted honest reactions before spending ₱699.</p>
+        <p><strong>Comparison with Post-Stream Survey:</strong> Comparing this to our two post-stream survey replies, viewers consistently said they enjoyed watching us try the Vermosa items but wanted even more audience interaction. Because two survey responses do not represent all 181 viewers, we treat them as directional feedback rather than the whole audience's opinion. Based on this feedback, one improvement for future streams is to <strong>ask viewers to vote "Buy" or "Bye" in the live chat before we reveal our final verdict</strong>.</p>
       </div>
 
       <div class="info-block">
         <h2>Strengths &amp; Successful Moments</h2>
-        <p>We accomplished our main objectives and successfully reviewed and introduced all the foods and products we had prepared, allowing us to share their features and our experiences with the audience. We also managed to conduct the livestream on the exact date we had originally planned, which showed our group's preparation, teamwork, and commitment. Although there were some technical difficulties along the way, we pushed through and completed the stream as intended.</p>
+        <p>We accomplished our main objectives and successfully reviewed all four Vermosa items we prepared, clearly stating each product's price in pesos, features, and honest "Buy or Bye" verdict. We also launched the livestream on schedule with strong teamwork across hosting, chat reading, and technical setup (Kristen Cortez on lighting, Aial Sooppy on audio, Annika Degala assisting, and Joaquin Tudlasan directing/camera).</p>
       </div>
 
       <div class="info-block">
-        <h2>Challenges During the Livestream</h2>
-        <p>One of our main challenges during the stream was the unstable Wi-Fi connection, which caused lagging and interruptions that affected the flow of our discussions and activities, making it harder for viewers to follow along.</p>
+        <h2>Challenges &amp; How We Handled the Wi-Fi Lag</h2>
+        <p><strong>What Happened &amp; Our Response:</strong> During the livestream, our primary Wi-Fi connection slowed down, causing brief video buffering and audio delays. To keep the stream running without disconnecting, we switched our hotspot connection to whichever group member had the strongest mobile data signal at that moment and repeated the product price and verdict once the stream stabilized. This kept the broadcast online and prevented a full drop, though a few seconds still lagged for viewers.</p>
+        <p><strong>Reflection for Future Projects:</strong> In a future livestream, the <strong>host</strong> (Althea Francisco with co-hosts) can pause product reveals during a delay and give a quick verbal recap once the connection stabilizes, while the <strong>chat reader</strong> (Mikaela Legaspi) can type the product name, price in pesos, and "Buy or Bye" verdict directly in the live chat so lagging viewers never miss key details.</p>
       </div>
 
     </div>

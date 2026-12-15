@@ -75,6 +75,7 @@
 
     .hero-content {
       max-width: 800px;
+      width: 100%;
     }
 
     .tag {
@@ -99,6 +100,35 @@
       margin: auto;
       color: #555;
       font-size: 1.1rem;
+    }
+
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 32px;
+    }
+
+    .hero-stat-box {
+      background: #ffffff;
+      border: 1px solid #dcd9ce;
+      border-radius: 6px;
+      padding: 14px 24px;
+      min-width: 165px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    }
+
+    .hero-stat-box strong {
+      display: block;
+      font-size: 1.35rem;
+      color: #242424;
+      line-height: 1.2;
+    }
+
+    .hero-stat-box span {
+      font-size: 0.8rem;
+      color: #666;
     }
 
     .hero-button {
@@ -153,6 +183,80 @@
     .concept-box h3 {
       font-size: 1.6rem;
       margin-bottom: 15px;
+    }
+
+    /* ===== PRODUCT REVIEW CARDS (UNIFORM LAYOUT) ===== */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .product-card {
+      background: #ffffff;
+      border: 1px solid #dcd9ce;
+      border-radius: 6px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+      transition: 0.3s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+    }
+
+    .product-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 4px;
+      border: 1px solid #e5e5e5;
+      margin-bottom: 16px;
+      background: #e9e7df;
+    }
+
+    .product-card h3 {
+      font-size: 1.3rem;
+      color: #242424;
+      margin-bottom: 4px;
+    }
+
+    .product-price {
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: #555;
+      margin-bottom: 12px;
+    }
+
+    .product-verdict {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 5px 12px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      font-weight: bold;
+      margin-bottom: 12px;
+    }
+
+    .verdict-buy {
+      background: #e6f4ea;
+      color: #1e7e34;
+      border: 1px solid #b7dfc2;
+    }
+
+    .verdict-bye {
+      background: #fce8e6;
+      color: #c5221f;
+      border: 1px solid #f5c2c0;
+    }
+
+    .product-reason {
+      font-size: 0.95rem;
+      color: #555;
+      line-height: 1.6;
     }
 
     /* ===== CARDS ===== */
@@ -333,7 +437,7 @@
       }
 
       nav {
-        gap: 12px;
+        gap: 10px;
       }
 
       nav a {
@@ -349,12 +453,20 @@
         letter-spacing: -2px;
       }
 
+      .hero-stat-box {
+        width: 100%;
+      }
+
       section.content-section {
         padding: 70px 5%;
       }
 
       .concept-box {
         padding: 25px;
+      }
+
+      .product-grid {
+        grid-template-columns: 1fr;
       }
 
       .source {
@@ -380,6 +492,7 @@
 
     <nav>
       <a href="#concept">Concept</a>
+      <a href="#products">Products</a>
       <a href="#audience">Audience</a>
       <a href="#research">Research</a>
       <a href="reviews.html">Reviews</a>
@@ -397,7 +510,6 @@
 
       <h1>
         Check before you choose<br>
-
       </h1>
 
       <p>
@@ -405,8 +517,23 @@
         Better and more informed choices.
       </p>
 
-      <a href="#concept" class="hero-button">
-        Explore Our Project ↓
+      <div class="hero-stats">
+        <div class="hero-stat-box">
+          <strong>648 Views</strong>
+          <span>Total Facebook Plays</span>
+        </div>
+        <div class="hero-stat-box">
+          <strong>181 Viewers</strong>
+          <span>Unique Individual Viewers</span>
+        </div>
+        <div class="hero-stat-box">
+          <strong>17 Live Viewers</strong>
+          <span>Peak Concurrent Audience</span>
+        </div>
+      </div>
+
+      <a href="reviews.html" class="hero-button">
+        Watch Livestream &amp; Analytics →
       </a>
 
     </div>
@@ -424,7 +551,7 @@
     </h2>
 
     <p class="section-intro">
-      Our group plans to create a product and food review livestream
+      Our group created a product and food review livestream
       that combines honest opinions with useful information.
     </p>
 
@@ -433,17 +560,17 @@
       <h3>Check Before You Choose</h3>
 
       <p>
-        Our livestream will review different products and food based
+        Our livestream reviewed different products and food from Vermosa based
         on factors such as quality, price, taste, usefulness, and safety.
         Instead of simply saying whether something is good or bad,
-        we want to provide information that viewers can consider before
+        we provided practical details that viewers can consider before
         buying or trying something.
       </p>
 
       <br>
 
       <p>
-        Through our website and livestream, we hope to create content
+        Through our website and livestream, we created content
         that is both entertaining and helpful while encouraging viewers
         to make safer and more informed choices.
       </p>
@@ -453,10 +580,62 @@
   </section>
 
 
+  <!-- ===== VERMOSA PRODUCT REVIEWS ===== -->
+  <section class="content-section" id="products">
+
+    <p class="section-label">02 — Featured Reviews</p>
+
+    <h2 class="section-title">
+      Vermosa Buy or Bye Verdicts
+    </h2>
+
+    <p class="section-intro">
+      A quick breakdown of every food and product we tested during our livestream, complete with prices and honest verdicts.
+    </p>
+
+    <div class="product-grid">
+
+      <article class="product-card">
+        <img src="korean-chicken.jpg" alt="Korean Chicken BBQ">
+        <h3>Korean Chicken BBQ</h3>
+        <div class="product-price">₱699.00</div>
+        <div class="product-verdict verdict-buy">Verdict: Buy</div>
+        <p class="product-reason"><strong>Reason:</strong> Generous serving size packed with smoky, savory flavor that easily justifies the ₱699 price tag for sharing.</p>
+      </article>
+
+      <article class="product-card">
+        <img src="sunscreen.jpg" alt="Dazzle Me Sunscreen">
+        <h3>Dazzle Me Sunscreen</h3>
+        <div class="product-price">₱229.00</div>
+        <div class="product-verdict verdict-buy">Verdict: Buy</div>
+        <p class="product-reason"><strong>Reason:</strong> Lightweight, non-greasy formula with zero white cast at a student-friendly ₱229 budget price.</p>
+      </article>
+
+      <article class="product-card">
+        <img src="donut.jpg" alt="Donut">
+        <h3>Donut</h3>
+        <div class="product-price">₱250.00</div>
+        <div class="product-verdict verdict-buy">Verdict: Buy</div>
+        <p class="product-reason"><strong>Reason:</strong> Soft dough with rich glaze and balanced sweetness that pairs well as an afternoon snack.</p>
+      </article>
+
+      <article class="product-card">
+        <img src="squishy.jpg" alt="Squishy">
+        <h3>Squishy</h3>
+        <div class="product-price">₱199.00</div>
+        <div class="product-verdict verdict-bye">Verdict: Bye</div>
+        <p class="product-reason"><strong>Reason:</strong> While cute and soft to squeeze, ₱199 is steep for a small novelty item with limited everyday use.</p>
+      </article>
+
+    </div>
+
+  </section>
+
+
   <!-- ===== AUDIENCE ===== -->
   <section class="content-section" id="audience">
 
-    <p class="section-label">02 — Our Viewers</p>
+    <p class="section-label">03 — Our Viewers</p>
 
     <h2 class="section-title">
       Who We're Creating This For
@@ -504,7 +683,7 @@
   <!-- ===== RESEARCH ===== -->
   <section class="content-section" id="research">
 
-    <p class="section-label">03 — Development</p>
+    <p class="section-label">04 — Development</p>
 
     <h2 class="section-title">
       From Ideas to Our Final Concept
@@ -566,7 +745,7 @@
   <!-- ===== PLATFORM & EQUIPMENT ===== -->
   <section class="content-section">
 
-    <p class="section-label">04 — Setup</p>
+    <p class="section-label">05 — Setup</p>
 
     <h2 class="section-title">
       Platform, Tools & Equipment
@@ -587,10 +766,9 @@
         </tr>
 
         <tr>
-          <td>YouTube</td>
+          <td>Facebook Live &amp; YouTube</td>
           <td>
-            Main livestreaming platform for presenting our reviews
-            and interacting with viewers.
+            Streamed live on Facebook Live (where analytics were recorded), with YouTube used as our earlier plan and archived recording platform.
           </td>
         </tr>
 
@@ -624,9 +802,9 @@
         </tr>
 
         <tr>
-          <td>Stable Internet</td>
+          <td>Mobile Data / Hotspot</td>
           <td>
-            Helps keep the livestream smooth and connected.
+            Backup hotspot switching to keep the livestream connected when Wi-Fi slowed down.
           </td>
         </tr>
 
@@ -647,15 +825,15 @@
   <!-- ===== ACTIVITIES ===== -->
   <section class="content-section">
 
-    <p class="section-label">05 — Content</p>
+    <p class="section-label">06 — Content</p>
 
     <h2 class="section-title">
       What Happens During the Stream
     </h2>
 
     <p class="section-intro">
-      Our livestream will have different activities so that the
-      content stays useful and interactive.
+      Our livestream included different activities so that the
+      content stayed useful and interactive.
     </p>
 
     <div class="cards">
@@ -709,177 +887,18 @@
 
   </section>
 
-    <!-- ===== LIVESTREAM RESULTS ===== -->
-  <section class="content-section" id="results">
-
-    <p class="section-label">08 — Our Livestream</p>
-
-    <h2 class="section-title">Buy or Bye: Results & Reflections</h2>
-
-    <p class="section-intro">
-      After completing our Buy or Bye livestream, we gathered
-      audience information and feedback to understand our
-      performance and identify ways to improve.
-    </p>
-
-    <!-- AUDIENCE ANALYTICS -->
-    <p class="section-label">01 — Audience Analytics</p>
-
-    <h2 class="section-title">Our Audience</h2>
-
-    <div class="cards">
-
-      <div class="card">
-        <div class="card-number">FEEDBACK FORM</div>
-        <h3>2 Responses</h3>
-        <p>Two viewers submitted feedback through our BBCute Google Form.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-number">LIVESTREAM VIEWERS</div>
-        <h3>To be updated</h3>
-        <p>Our actual livestream audience count will be added here.</p>
-      </div>
-
-    </div>
-
-    <br><br>
-
-    <!-- VIEWER FEEDBACK -->
-    <p class="section-label">02 — Viewer Feedback</p>
-
-    <h2 class="section-title">What Our Viewers Said</h2>
-
-    <div class="concept-box">
-
-      <h3>What They Enjoyed</h3>
-
-      <p>
-        "I really enjoyed your stream! It was fun, engaging,
-        and entertaining. What I enjoyed the most was how
-        everyone interacted and shared their energy throughout
-        the stream. It made the experience more enjoyable
-        and interesting to watch because it felt natural and welcoming."
-      </p>
-
-      <br>
-
-      <h3>What They Suggested</h3>
-
-      <p>
-        "I think future streams could have more audience interaction,
-        especially once the Wi-Fi connection is more stable.
-        This would make it easier to enjoy fun activities and
-        engaging discussions without interruptions."
-      </p>
-
-      <br>
-
-      <h3>Our Understanding of the Feedback</h3>
-
-      <p>
-        Our viewers enjoyed watching the members try different
-        products, especially those bought from Vermosa.
-        However, they also noticed that our unstable Wi-Fi
-        caused interruptions and made parts of the stream
-        difficult to watch.
-      </p>
-
-    </div>
-
-    <br><br>
-
-    <!-- TEAM CONTRIBUTIONS -->
-<p class="section-label">03 — Our Team</p>
-
-<h2 class="section-title">Team Contributions</h2>
-
-<p class="section-intro">
-  Each member contributed to preparing and conducting
-  our Buy or Bye livestream.
-</p>
-
-<div class="cards">
-
-  <div class="card">
-    <h3>Althea Francisco</h3>
-    <p><b>Contribution:</b> Hosted the livestream and reviewed the products and food.</p>
-  </div>
-
-  <div class="card">
-    <h3>Kirsteen Eugenio</h3>
-    <p><b>Contribution:</b> Co-hosted and helped review the products and food.</p>
-  </div>
-
-  <div class="card">
-    <h3>Mikaela Legaspi</h3>
-    <p><b>Contribution:</b> Read and responded to viewers' comments in the chat.</p>
-  </div>
-
-  <div class="card">
-    <h3>Kristen Cortez</h3>
-    <p><b>Contribution:</b> Checked the lighting and made sure the hosts were visible on camera.</p>
-  </div>
-
-  <div class="card">
-    <h3>Aial Sooppy</h3>
-    <p><b>Contribution:</b> Tested the microphones and adjusted the background music.</p>
-  </div>
-
-  <div class="card">
-    <h3>Annika Degala</h3>
-    <p><b>Contribution:</b> Assisted the hosts and helped address difficulties during the livestream.</p>
-  </div>
-
-  <div class="card">
-    <h3>Joaquin Tudlasan</h3>
-    <p><b>Contribution:</b> Checked the camera and made sure the hosts were clearly visible.</p>
-  </div>
-
-</div>
-
-<!-- FUTURE IMPROVEMENTS -->
-<div class="concept-box" style="margin-top: 40px;">
-     
-      <h3>Our Plans for Future Streams</h3>
-
-      <p>
-        Based on the feedback we received, our group plans to:
-      </p>
-
-      <br>
-
-      <p>
-        • Improve our Wi-Fi connection to reduce lag and interruptions.
-      </p>
-
-      <p>
-        • Add more interactive activities and discussions.
-      </p>
-
-      <p>
-        • Encourage viewers to participate through questions and comments.
-      </p>
-
-      <p>
-        • Improve our overall livestream preparation and teamwork.
-      </p>
-
-    </div>
-
-  </section>
 
   <!-- ===== SMART GOALS ===== -->
   <section class="content-section" id="goals">
 
-    <p class="section-label">04 — Our Plan</p>
+    <p class="section-label">07 — Our Plan</p>
 
     <h2 class="section-title">
       SMART Goals
     </h2>
 
     <p class="section-intro">
-      Our goals help keep the project specific, realistic, and
+      Our goals helped keep the project specific, realistic, and
       connected to the purpose of our livestream.
     </p>
 
@@ -908,7 +927,7 @@
         <h3>Achievable</h3>
         <p>
           Use accessible tools such as smartphones, laptops,
-          Canva, and Google Sites.
+          Canva, and GitHub Pages.
         </p>
       </div>
 
@@ -925,8 +944,8 @@
         <div class="smart-letter">T</div>
         <h3>Time-Bound</h3>
         <p>
-          Finalize our website content and livestream plan
-          by our next group meeting.
+          Finalize our website content and livestream reflection
+          on schedule.
         </p>
       </div>
 
@@ -938,7 +957,7 @@
   <!-- ===== SOURCES ===== -->
   <section class="content-section">
 
-    <p class="section-label">05 — References</p>
+    <p class="section-label">08 — References</p>
 
     <h2 class="section-title">
       Sources We Used
@@ -1047,7 +1066,7 @@
     <br>
 
     <p>
-      BBCUTE • B03 10-1 • 2026
+      Group 4 • 2026
     </p>
 
   </footer>
